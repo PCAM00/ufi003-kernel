@@ -1,4 +1,8 @@
 name: Release kernel deb packages
+
+permissions:
+  contents: write
+
 on:
   push:
     tags:
